@@ -15,9 +15,9 @@ report/ final report
 Team <number>, Section <section>
 | Member | Roll no | GitHub profile |
 |--------|---------|----------------|
-| <Jamkandikar BhavaniPrasad> (leader) | | https://github.com/JamkandikarBhavani |
-| <Kannappan Arun> | | https://github.com/<username> |
-| <Pogakula Vishal> | | https://github.com/<username> |
+| <Jamkandikar BhavaniPrasad> (leader) | 2620030165 | https://github.com/JamkandikarBhavani |
+| <Kannappan Arun> | 2620030184| https://github.com/<kannappanarunmeyyappan-cmd> |
+| <Pogakula Vishal> |2620030168 | https://github.com/<vishalpogakula19-netizen> |
 ## Abstract
 Step Up: Fitness Tracker Coach is a comprehensive mobile health and wellness application designed to motivate users toward an active lifestyle through intelligent activity monitoring and personalized coaching.
 Full abstract: Abstract.docx>
