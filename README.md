@@ -21,20 +21,6 @@ Team <number>, Section <section>
 ## Abstract
 Step Up: Fitness Tracker Coach is a comprehensive mobile health and wellness application designed to motivate users toward an active lifestyle through intelligent activity monitoring and personalized coaching.
 Full abstract: Abstract.docx>
-## Folders
-<one line for each folder>
-## How to run
-Requirements: <for example, Java 11>
-- Module 1: <compile and run commands>
-- Module 2: <compile and run commands>
-## Module status
-| Module | Technique | Brute force | Efficient | Tests | Matches worked
-example |
-|--------|-----------|-------------|-----------|-------|---------------------
-3 / 6
----|
-| M1 | Counting and hashing | | | | |
-| M2 | Recursion / backtracking / memoisation | | | | |
 ## Progress
 | Week | Target | Status | Done by |
 |------|--------|--------|---------|
