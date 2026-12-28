@@ -26,8 +26,8 @@ Full abstract: Abstract.docx>
 |------|--------|--------|---------|
 | 1 | Data generator, M1 | | |
 | 2 | M1 and M2 (Review 1) | | |
-| 3 | M3 | started | |
-| 4 | M4 | Not started | |
+| 3 | M3 |  | |
+| 4 | M4 | started | |
 | 5 | M5 | Not started | |
 | 6 | M6 | Not started | |
 | 7 | Integration, report, demo | Not started | |
