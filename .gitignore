@@ -1,0 +1,23 @@
+# Java compiled files
+*.class
+*.jar
+
+# IDE settings
+.idea/
+*.iml
+
+# Generated data
+data/generated/
+*.log
+
+# Temporary files
+*.tmp
+
+# Build folders
+build/
+out/
+target/
+
+# Operating system files
+.DS_Store
+Thumbs.db
