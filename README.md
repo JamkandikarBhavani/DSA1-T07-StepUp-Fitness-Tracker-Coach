@@ -3,11 +3,11 @@ Abstract.docx project abstract (Word file)
 .gitignore
 data/ data generator
 m1-hashing/ Module 1 (CO1)
-m2-recursion/ Module 2 (CO2)
-m3-<technique>/
-m4-<technique>/
-m5-binary-search/
-m6-<technique>/
+m2-recursion/ Module 2
+m3-arrays and strings/ Module 3
+m4-searching/ Module 4
+m5-binary-search/ Module 5
+m6-linkedlist stacks queues/ Module 6
 integration/ final combined program
 report/ final report
 
